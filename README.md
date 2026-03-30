@@ -1,4 +1,4 @@
-## Hi there 👋
+## gha msali kri o drt hadchi 
 
 <!--
 **kinzo3/kinzo3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
